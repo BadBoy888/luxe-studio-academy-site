@@ -96,7 +96,7 @@ em{font-style:italic;color:var(--gold)}
 .preloader.is-done{opacity:0;visibility:hidden}
 @keyframes preHide{to{opacity:0;visibility:hidden}}
 .preloader{animation:preHide .8s var(--ease) 3.6s forwards}
-.pre-logo{width:clamp(86px,14vw,118px);height:auto;opacity:0;transform:translateY(14px);animation:markIn 1.1s var(--ease) .15s forwards}
+.pre-logo{width:clamp(100px,16vw,140px);height:auto;opacity:0;transform:translateY(14px);animation:markIn 1.1s var(--ease) .15s forwards}
 @keyframes markIn{to{opacity:1;transform:none}}
 .pre-bar{width:min(240px,50vw);height:1px;background:rgba(245,237,227,.16);overflow:hidden}
 .pre-bar i{display:block;height:100%;width:100%;background:var(--gold);
@@ -363,7 +363,7 @@ body.is-ready .hero-scroll{opacity:1}
 /* ---------- footer ---------- */
 .footer{background:var(--ink-2);border-top:1px solid var(--line);padding-top:clamp(50px,7vw,80px)}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(26px,4vw,48px);padding-bottom:clamp(40px,6vw,66px)}
-.foot-mark{width:92px;height:auto;display:block;margin-bottom:18px}
+.foot-mark{width:120px;height:auto;display:block;margin-bottom:18px}
 .foot-brand b{font-family:var(--serif);font-size:1.7rem;letter-spacing:.3em;display:block}
 .foot-brand small{font-size:.56rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-soft);display:block;margin-top:8px}
 .foot-brand p{color:var(--muted);font-size:.88rem;max-width:30ch;margin:20px 0 0}
@@ -400,7 +400,7 @@ body.is-ready .hero-scroll{opacity:1}
   .media.tall{aspect-ratio:4/5}
 }
 @media (max-width:560px){
-  .brand-mark{height:44px}
+  .brand-mark{height:48px}
   .brand b{font-size:1.1rem;letter-spacing:.28em}
   .brand small{font-size:.42rem;letter-spacing:.3em}
   .craft-grid{grid-template-columns:1fr}
