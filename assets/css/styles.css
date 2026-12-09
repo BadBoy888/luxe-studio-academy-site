@@ -94,6 +94,8 @@ em{font-style:italic;color:var(--gold)}
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
   transition:opacity .9s var(--ease),visibility .9s;}
 .preloader.is-done{opacity:0;visibility:hidden}
+@keyframes preHide{to{opacity:0;visibility:hidden}}
+.preloader{animation:preHide .8s var(--ease) 3.6s forwards}
 .pre-logo{width:clamp(86px,14vw,118px);height:auto;opacity:0;transform:translateY(14px);animation:markIn 1.1s var(--ease) .15s forwards}
 @keyframes markIn{to{opacity:1;transform:none}}
 .pre-bar{width:min(240px,50vw);height:1px;background:rgba(245,237,227,.16);overflow:hidden}
